@@ -1,0 +1,10 @@
+StorePath: /nix/store/idc02ri08adfjv2cij79zzq35vdh3iwp-xwayland-24.1.15
+URL: nar/0gf5hf2gmxaymq2c3xixbiwmhrk4rl22vk2d19sff1475xgv4y3c.nar.zst
+Compression: zstd
+FileHash: sha256:0gf5hf2gmxaymq2c3xixbiwmhrk4rl22vk2d19sff1475xgv4y3c
+FileSize: 1387281
+NarHash: sha256:1zay0lgwhqn97rb3ybfx6riqlq9537rjn7c9gmwp76qx5ck74c3q
+NarSize: 3041696
+References: 00mpgdrlblwr5jd0w7c4gn00gpkfzdsh-xkeyboard-config-2.49 26dr6zj24xb28dgdybs7qxka8rphzqyz-libxau-1.0.12 3js83frkk8y8y31s8lkvlcwjci1qm0bd-libxshmfence-1.3.3 4dspqhpj5jb89cj8z1y4gnialbmhwz77-pixman-0.46.4 754mnxiiif3q5jm5qvczm0a0d50bp9zf-glibc-2.44-57 81as56xab11hadwz4amf5qc9mc6cmdqn-libunwind-1.8.3 88ajzmvi6q91z6sayqyhmbdlixzyqnjv-xkbcomp-1.5.0 8bsy6rcf1yybx73sx2fsxm0v6niscgw0-mesa-libgbm-26.1.3 a3ll6ys0alf50cznrfcjz7iymh0kqwxa-libdrm-2.4.134 a9j6xwsdym12khjvw79jhrrq5p2p6i5x-libei-1.6.0 akpl7lqcprx17c4hja50iyzr64d8sj31-libxcvt-0.1.3 f2vx9dwv62pmwpz26nsv94kq5jb7b3gp-bash-interactive-5.3p20 fndx5q2c3745k3mv7spgakzsih55q5jr-libxdmcp-1.1.5 gm9ywss4fn7pf0x44nxfb68sr9xq27q7-libepoxy-1.5.10 idc02ri08adfjv2cij79zzq35vdh3iwp-xwayland-24.1.15 lch8lxmgdirpbpd514glgrghlva1j3fi-libtirpc-1.3.7 riyapa7ii5bv910nr7gcdb5qz37371zw-openssl-3.5.9 rjjl19kz27kajs8359hy11wbg416j16f-libdecor-0.2.5 skpm4x2gspvmzphjpkga9cj5fmcya83f-wayland-1.26.0 x1m4b5n6ky88jsprlyvddz5vafh136sm-libxfont_2-2.0.9 x7d1v0lbqayqnikicyfcx049p8b8c3sk-libglvnd-1.7.0
+Deriver: ch1mc0rdwzkyr9q2fm9g5wd179lph75x-xwayland-24.1.15.drv
+Sig: gimbal-cache-1:lbrll4zq/RchS0VBMwPfwdu4THgZIklFevBwu6w0SEJD3tzXpULfYcGRdJ4SGxYyK2vhin9PYMwQF5lSrMMDCA==

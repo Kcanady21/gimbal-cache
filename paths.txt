@@ -1,0 +1,9 @@
+/nix/store/0rj7aqwzagichiw4942id042cgcw65xh-gimbal-text-0.1.1
+/nix/store/4ddy2zxwhhkqwahl77cdh64h7km33xqm-gimbal-session-0.1.0
+/nix/store/9lxwlf843vzbidgn1d4cxr54fgkkfkax-mango-nightly
+/nix/store/a81pnw2lhj6bphqlm5rzq1nr49d4lxcc-gimbal-files-0.2.0
+/nix/store/drjd4mzl6kgxb26wx7nmzdndjp193g8m-scenefx-git-lib
+/nix/store/dv0a5i46blb6rjs38adsf32c7051r3df-gimbal-nixpkgs-packages-8ce6465
+/nix/store/idc02ri08adfjv2cij79zzq35vdh3iwp-xwayland-24.1.15
+/nix/store/k3l0dcgz9b4m2jyp507kh418cmcq9rr6-gimage-0.1.1
+/nix/store/ki2hdj0vgwbacpljx0bsik9f0zpzs14w-gimbal-manager-0.8.0

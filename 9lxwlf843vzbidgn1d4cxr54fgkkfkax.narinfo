@@ -1,0 +1,10 @@
+StorePath: /nix/store/9lxwlf843vzbidgn1d4cxr54fgkkfkax-mango-nightly
+URL: nar/08ysz5q6mwqc7jplwc7x684wzx1wbpfh5qd5sgkrfkz7xspzrhl5.nar.zst
+Compression: zstd
+FileHash: sha256:08ysz5q6mwqc7jplwc7x684wzx1wbpfh5qd5sgkrfkz7xspzrhl5
+FileSize: 478587
+NarHash: sha256:1wv0arqrcd9ig9fapwznfxjgfp6dain9zn8xwq6kv9x84ndl9lki
+NarSize: 1121768
+References: 0xv35fl53r5j8l99wcxqy417bx98ldn1-pcre2-10.49 2crlnsk5l7xhmig18drssz3n1hfvk3x5-libxkbcommon-1.13.2 4dspqhpj5jb89cj8z1y4gnialbmhwz77-pixman-0.46.4 66nspi67gn1ywc986akcvybi36j5qafq-libxcb-wm-0.4.2 72hvf71q0vfmbyms50qgf59cnzabawm9-glib-2.90.1 754mnxiiif3q5jm5qvczm0a0d50bp9zf-glibc-2.44-57 8d69sjaxbzhdsv77dmg92xwayibi84hg-wlroots-0.20.2 cbjjh37wb0scwg7mn2819cknjivw1gp8-libinput-1.31.3 drjd4mzl6kgxb26wx7nmzdndjp193g8m-scenefx-git-lib ki94jr21jvd1av42f3amibjmikwhz7z6-libxcb-1.17.0 rp06wc3qjpvqc0jh5wxf8av9dxm86z4n-pango-1.58.2 skpm4x2gspvmzphjpkga9cj5fmcya83f-wayland-1.26.0 w579q56w7fqxsliwpbhbsibmy07dxlpm-cjson-1.7.19 x7d1v0lbqayqnikicyfcx049p8b8c3sk-libglvnd-1.7.0 xczxw5b4id054yzma9s89wk0pbc1l28s-cairo-1.18.6
+Deriver: fnmhmyhqm6vvwx4rkjkhb67264kxcrw1-mango-nightly.drv
+Sig: gimbal-cache-1:UyT505jWZWjIzSQGr7+MtssWAAJ++K7LbKuPDqqX7Cacv5zR/X5n9A0J5q2H4/WzJAddMQYbd3kv7fvP8q1AAw==
