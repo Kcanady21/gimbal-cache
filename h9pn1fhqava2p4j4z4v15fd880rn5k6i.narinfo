@@ -1,0 +1,10 @@
+StorePath: /nix/store/h9pn1fhqava2p4j4z4v15fd880rn5k6i-gimbal-manager-0.13.0
+URL: nar/1zhrpy7x0l0k86gs37bvibl6rp61357wvmxf04wdhy7rnnf9m6gm.nar.zst
+Compression: zstd
+FileHash: sha256:1zhrpy7x0l0k86gs37bvibl6rp61357wvmxf04wdhy7rnnf9m6gm
+FileSize: 3364781
+NarHash: sha256:09ybxn2fpsqvjx5s0n7da5djnjfmj6y2rhwnkp1xsmncavcb1xx3
+NarSize: 9217416
+References: 4xqn7w1bzyqq6sbdwsa2kq6718vj9f6g-gcc-16.2.0-lib 6x8dpq78nr99c17p4fm4xf9iyk4q2z8h-librsvg-2.63.4 72hvf71q0vfmbyms50qgf59cnzabawm9-glib-2.90.1 754mnxiiif3q5jm5qvczm0a0d50bp9zf-glibc-2.44-57 84f51khcdyhm4774j8zpm92wbl9l80fw-wget-1.25.0 bx3rs81wwi6r6q8ygvs9jwdd6q24j2vd-curl-8.23.0-bin c1ppya716z9d1kmc4a5m9s4dz0whqzzx-squashfs-tools-4.7.5 dk88liwfgr1c3zgv1ic54kd01x58if5q-bubblewrap-0.13.1 f2vx9dwv62pmwpz26nsv94kq5jb7b3gp-bash-interactive-5.3p20 fd3vmv0y5rizw82kk97bamnszdxwxmld-libsecret-0.21.8.2 gxs4f3va43lbdy40vkg6lfaxqdzrnh7b-gsettings-desktop-schemas-51.0 h9pn1fhqava2p4j4z4v15fd880rn5k6i-gimbal-manager-0.13.0 kibqm8qcdcxx8lwpd61szq8yaag4pd65-dconf-51.0-lib pf8mjkljzm75rwz1ypwj7nzzma989764-dpkg-1.23.7 rp06wc3qjpvqc0jh5wxf8av9dxm86z4n-pango-1.58.2 s6c66brsgwcgmc8ryx3hwvp4jw83bgn9-libadwaita-1.10.0 xczxw5b4id054yzma9s89wk0pbc1l28s-cairo-1.18.6 xvw5x4mnyx8mdbwcsclvfyq7ka04s2nz-gtk4-4.24.1
+Deriver: 8rja63xn2gir4hd42vkn5234gd61brkd-gimbal-manager-0.13.0.drv
+Sig: gimbal-cache-1:o5rFsjVphpAwdsafr6+4tMy1xNrKnr+aeznRWRidt+Jmgxrj9JSM8SxNJMfDTAPffsQtrg/i2GYdwKppLSTTCA==
