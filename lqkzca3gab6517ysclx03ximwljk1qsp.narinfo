@@ -1,0 +1,10 @@
+StorePath: /nix/store/lqkzca3gab6517ysclx03ximwljk1qsp-scenefx-git-lib
+URL: nar/1g6p4gprwr8b4izlfjcabwyg1n3wnvhk3ym5mrialvpvkwjmvz03.nar.zst
+Compression: zstd
+FileHash: sha256:1g6p4gprwr8b4izlfjcabwyg1n3wnvhk3ym5mrialvpvkwjmvz03
+FileSize: 94729
+NarHash: sha256:1kaxx0jls7lcsn8ry4xyjn1b3ig6knagdxy6j68cbb24grpywnl1
+NarSize: 234088
+References: 6fmf3zp29i595vshfv10qln56m2ypww8-pixman-0.46.4 91ahk2ivyaavcm9c0l9wfhd1nz444c7p-lcms2-2.19.1 93alcdmjvwa315fd5j5rfc7q86lk702l-wlroots-0.20.2 fnbham638axrrfpkmkhrmkhs50d76cyh-glibc-2.44-79 iiqhchi51d023xj6pknz3h994fpp5qrn-mesa-libgbm-26.1.3 m52ljil72k8v41v2sjyzxnszrxr1s1s5-libdrm-2.4.134 pp8z4xybx90zg9p5wvkc3gsmlp58lvhl-libglvnd-1.7.0 z9jhqv2y25ghybrk0h53fbavcmf1gxna-wayland-1.26.0
+Deriver: nh50xq7b5v01bqxbhj15qch8yqrks6z5-scenefx-git.drv
+Sig: gimbal-cache-2:q+eSj93SN0Tz2mCTGJfdgNovGvbnP9nWMB1Terh0ZPIfAf75H5msbPkRDBv7cHaXF0T4L7LR1A2v3cyU3soTDg==

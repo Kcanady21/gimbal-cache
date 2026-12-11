@@ -1,0 +1,10 @@
+StorePath: /nix/store/yivayh9l47nz4l6ydyssk5y91nba2524-gimbal-manager-0.47.0
+URL: nar/0wxmdk5vwmh8gdwx0yr25b3njimlahiass0nak418187bm1aw3n9.nar.zst
+Compression: zstd
+FileHash: sha256:0wxmdk5vwmh8gdwx0yr25b3njimlahiass0nak418187bm1aw3n9
+FileSize: 7468497
+NarHash: sha256:0cqhrnahd6f7cqlkqnd3l81k5gshimzrrqci9wk8j0l2wm1bxdqz
+NarSize: 22028968
+References: 02l0mfs8klg8m6sz9rb5sfya15yxs901-squashfs-tools-4.7.5 2k5xy6clbkp2qrq6pldzy11vlp9vw0sx-libcupsfilters-2.1.1 3r57nrabqka34f0rscv7i167sivz3fly-gcc-16.2.0-lib 5fmhnr5pc5ywrn9d3bx4fjdhv156zi9z-wget-1.25.0 6ilvnj7fp3gpgsigkxa23bnvxnxbl0d9-bubblewrap-0.13.1 6rbmc3cha6plfjlzii95vic5c4xkkcrx-glib-2.90.1 ddbfflcnpqg2mg6dvw6ffcfijgir29pz-curl-8.23.0-bin fnbham638axrrfpkmkhrmkhs50d76cyh-glibc-2.44-79 fs0cbcpvy8ab6ihvqcsmzv39dpgxfxyf-libxkbcommon-1.13.2 ghzam6352sirzgxjcn47x2fpf90znlpy-librsvg-2.63.4 gss30ycpjq1p3p3kjq665lniy4ybx2ld-dconf-51.0-lib hgzccglm9jkdc84z9yprcx0fw6h5g4la-gtk4-4.24.1 i95bi4d4jkkl2rxx22b4rc9zprb45ivf-libadwaita-1.10.0 iwd7kh1qhwy4zchb8bgf8kv1jhhgl62c-tzdata-2026f mjc47jbf137dfsq75djdzrny7f8mhrdp-libpulseaudio-17.0 mqkzcm3abc36vn92b9hb2x8ar39wm85q-dpkg-1.23.7 qyr490md037kr0r7hgi3jmk8l8v898dh-cups-2.4.20 rjfslmidx97pfqgnm1lkljqs8z9qbx9c-cairo-1.18.6 w383bc6jyrp453y4b5qb3hf05r6wzmyz-pango-1.58.2 wjs5vnkw1kxr0c76ncrmsr5sjsgz1iwi-bash-interactive-5.3p20 x10krwnrn1376j6if7wmak5z099p8qqz-gsettings-desktop-schemas-51.0 yd8rmjh3aqg7gx79agzc44w7mqdwkfhg-graphene-1.10.8 yivayh9l47nz4l6ydyssk5y91nba2524-gimbal-manager-0.47.0 yvl1aw7c3dd5ypb7gcv77sr8bpy8pdgk-libsecret-0.21.8.2 ywycf8160ab0dwzmli13345n3p3zp6ym-xkeyboard-config-2.49
+Deriver: 9n3wdzglg1106rn6b2swzrynjkaz83n7-gimbal-manager-0.47.0.drv
+Sig: gimbal-cache-2:wFEQXu68QOf9zsrYIAZ423owtoO2K1CAKbgAxp6sEwi9DLWuuchSMWag4a/YNiKDHEe2fOL3ezJ/RGOMwIYTBQ==

@@ -1,0 +1,10 @@
+StorePath: /nix/store/z8ph8y0hqqxgahsnqnf9dy306iawh0a4-r-pak-0.11.1
+URL: nar/1vvkyrd8945vhllmcpgnbqm67k64i63lkzpgf460ybh8lr35vf9i.nar.zst
+Compression: zstd
+FileHash: sha256:1vvkyrd8945vhllmcpgnbqm67k64i63lkzpgf460ybh8lr35vf9i
+FileSize: 7610630
+NarHash: sha256:0h9rp0gqchfs35n2d9cby6bcgl9gq18lp95b8r5fab2qajf83jq8
+NarSize: 12925328
+References: 2lqi7mplj6pnns70jgc17wlx8smj20zn-curl-8.23.0 754mnxiiif3q5jm5qvczm0a0d50bp9zf-glibc-2.44-57 7669nqi1z4wx0srfysq2zfwbk99rz7m4-glibc-2.44-57-dev rad3vm43l3zqnyzz9szga2gf0i09f2px-gcc-16.2.0 yp7j2i9zp0al1kcfr3v8p8mpmqpkhdv5-R-4.6.1 z8ph8y0hqqxgahsnqnf9dy306iawh0a4-r-pak-0.11.1
+Deriver: kw193l9gnd3wjyar8ni9n7acvfkgqjaa-r-pak-0.11.1.drv
+Sig: gimbal-cache-2:lPCdnZgq6Xei/4pF1iIpgipZmEWyFEgrD9P23ext3uJ3T9SdUAH+4CMGSp6E3f0Pbu2rptSuBf1gJMiJI2rSAg==

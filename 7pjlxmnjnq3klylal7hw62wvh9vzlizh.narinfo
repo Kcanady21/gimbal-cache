@@ -1,0 +1,10 @@
+StorePath: /nix/store/7pjlxmnjnq3klylal7hw62wvh9vzlizh-xwayland-24.1.15
+URL: nar/1amplfmn3a6jjjnjwrdmmysyc7kkrk8xmr88lhx4g4prvayv31n1.nar.zst
+Compression: zstd
+FileHash: sha256:1amplfmn3a6jjjnjwrdmmysyc7kkrk8xmr88lhx4g4prvayv31n1
+FileSize: 1387267
+NarHash: sha256:06snncm1qjhwdm52wiaxyfp3qyv0xzf9z7nlxyqflbbn9s92wbls
+NarSize: 3041696
+References: 0ny2q8ksjya0b8vk0wsq03jnlhjm1zh0-libxau-1.0.12 1gj6643hpkh6g84mcz0ishazlxfxil67-libxcvt-0.1.3 2ci9jmqj62kvlwq71nx3958xn92rp2l3-libtirpc-1.3.7 5wsf1mjx45h9zh56w9inb6nycn6n4320-libxfont_2-2.0.10 6fmf3zp29i595vshfv10qln56m2ypww8-pixman-0.46.4 754xgmh6ni310qkyx00asqmi9xnybzmq-libei-1.6.0 7pjlxmnjnq3klylal7hw62wvh9vzlizh-xwayland-24.1.15 8znaafghfjkhixmnbvmc8f1lnziha4i1-openssl-3.5.9 br5r3b80214vvwx0r4p9myfqybryilsl-libunwind-1.8.3 fnbham638axrrfpkmkhrmkhs50d76cyh-glibc-2.44-79 iiqhchi51d023xj6pknz3h994fpp5qrn-mesa-libgbm-26.1.3 m52ljil72k8v41v2sjyzxnszrxr1s1s5-libdrm-2.4.134 mpxs0zh2srlxvfr4ry1b7d8lfbrip4b5-libdecor-0.2.5 pp8z4xybx90zg9p5wvkc3gsmlp58lvhl-libglvnd-1.7.0 qiccw4ca10ns1b8kyiqimb5wa930gv8p-libxdmcp-1.1.5 sb3zz92w2qdb8ysc2ir7byv3h48sf9ci-xkbcomp-1.5.0 sh9s1vd2www861yqm6fp9xdzwyyqk4yg-libxshmfence-1.3.3 wjs5vnkw1kxr0c76ncrmsr5sjsgz1iwi-bash-interactive-5.3p20 xbkz7m8aknhxavbgdfl8db3dkad52i2l-libepoxy-1.5.10 ywycf8160ab0dwzmli13345n3p3zp6ym-xkeyboard-config-2.49 z9jhqv2y25ghybrk0h53fbavcmf1gxna-wayland-1.26.0
+Deriver: rnnl431y5h8f1j944darc99bwhr8hbvx-xwayland-24.1.15.drv
+Sig: gimbal-cache-2:FS6gcEn5qc+iopbXphO1MsHgBwr4hNk+eRVg1WekhzJUNoSPOmKnH3j/qBKjmd3SqrUMbJDEdOjK6BY76R/9Cg==

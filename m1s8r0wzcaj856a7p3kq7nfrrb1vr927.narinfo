@@ -1,0 +1,10 @@
+StorePath: /nix/store/m1s8r0wzcaj856a7p3kq7nfrrb1vr927-gimbal-r-4.6.1
+URL: nar/0a8wf3i93cd44ldsymfy6wz9hqilw3hblrkzrnaxwjmd0dh59s8j.nar.zst
+Compression: zstd
+FileHash: sha256:0a8wf3i93cd44ldsymfy6wz9hqilw3hblrkzrnaxwjmd0dh59s8j
+FileSize: 106569
+NarHash: sha256:0hdicjgs8n6kmlggmc08jv3mx9a9fly2777nhyhn1irn22jr0mmb
+NarSize: 160280
+References: 0vvpq4547vfdln9nqsxvk8fmhvjl72np-jq-1.8.2-bin 0zdn2x23hz85xklbwfz82kayshf4gz72-r-cluster-2.1.8.3 1cyiaq51190ixf0i9zs3rk4wqrfcxsvl-bash-5.3p20 3fpypqjc14mk3ijpibayff6kcyw4vaqn-gnugrep-3.12 5wkvwa1i5bvn3wd63pxwg2y3g9jgnb90-r-MASS-7.3-66 754mnxiiif3q5jm5qvczm0a0d50bp9zf-glibc-2.44-57 7bfk5hvhy3lypzawq2476a5b26p0lp27-r-rpart-4.1.27 9v5fpcr3f9x58sgqaz8zzvqq1y8ggdc0-r-class-7.3-24 bs5233ky4zk74yp45cxm36r515nivya2-r-survival-3.8-12 c2nhsd8y4zah0d111gp47yg4nr0x2109-r-Matrix-1.7-6 cjndvc0agg4x52ddxblsrxz9sddv38sp-r-nnet-7.3-21 f0jgqrblv8pzpqgi4ixr4wjm4dz2k9kc-gawk-5.4.1 f2vx9dwv62pmwpz26nsv94kq5jb7b3gp-bash-interactive-5.3p20 ff9gnzdqyb2111z4pmvqbb6w4jn1kfwz-r-spatial-7.3-19 g1mwqs7bqlbmymsaln0xkk05i3zhk908-gimbal-r-debian-names.txt g57zg1bh6jvpzvzdpn0x6dlkcdfh55wm-coreutils-9.12 i5jhdlynln5nh2f7nm4pr45d74lz72iy-r-foreign-0.8-91 m1s8r0wzcaj856a7p3kq7nfrrb1vr927-gimbal-r-4.6.1 msq8wmi0bc7ld0mvvwh9wlzhv50djcik-r-nlme-3.1-171 nkffcvc8hk8a9yzq8pvsyhywb1znyfqa-r-boot-1.3-32 pm6d28f71s3q401nyqd7byw34wmigyha-gimbal-r-index.tsv pxx1aw6jlvd7y388qz1pygbr0ggmssmv-r-codetools-0.2-20 py560zdzk2rgaad99z4sya2fznqglr2h-source r16dsff7sagxssvf9ymbramdnlx6l2la-r-mgcv-1.9-4 slbriwdj99mf99kwr371f6dbm6kjc403-r-KernSmooth-2.23-27 w79gjdj7fmq6100g974a5cqq6kyjay9s-r-lattice-0.23-1 xk4m40bir79r77dpd4fhn07mqglby6mx-gnused-4.10 yp7j2i9zp0al1kcfr3v8p8mpmqpkhdv5-R-4.6.1 z8ph8y0hqqxgahsnqnf9dy306iawh0a4-r-pak-0.11.1 zs7njpgyhyfwrbwr883axjvjzdxm5plq-gimbal-r-tools
+Deriver: sy0msvklw78i04gghrgd2nznjjlmjbg5-gimbal-r-4.6.1.drv
+Sig: gimbal-cache-2:p0dcLiUTPg8elo8n93/Izp1uUcMCsLs+zSsJkdxQEd/6JZB3VP3e66Ji4CyuggVaMD4XkHPB/pxOZ6xuzzV9Bg==

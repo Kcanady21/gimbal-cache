@@ -1,0 +1,10 @@
+StorePath: /nix/store/pm6d28f71s3q401nyqd7byw34wmigyha-gimbal-r-index.tsv
+URL: nar/1ainrrxxvv4i3d7grwqllzycrqdp66gk2hx7vk41iywz2z4d24jm.nar.zst
+Compression: zstd
+FileHash: sha256:1ainrrxxvv4i3d7grwqllzycrqdp66gk2hx7vk41iywz2z4d24jm
+FileSize: 309160
+NarHash: sha256:0bhg5v9nnxznlij2z0pq06fwvgb9jy260xk1l1wm8z17v0i2lf6l
+NarSize: 979184
+References: 
+Deriver: 9gb6rwg79zcvfaz0mxwnqzlx7zdiamj3-gimbal-r-index.tsv.drv
+Sig: gimbal-cache-2:Vm3oZAhA64pNcqVDltQGakwdD33SWOda2FLe/GCpZdWcyZfuIuRJyvYCpFAljeGxS7qnEEEdbfFE8932deROCw==
