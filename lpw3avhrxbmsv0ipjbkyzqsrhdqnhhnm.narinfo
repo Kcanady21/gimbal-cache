@@ -1,0 +1,10 @@
+StorePath: /nix/store/lpw3avhrxbmsv0ipjbkyzqsrhdqnhhnm-mango-nightly
+URL: nar/10dpg7v698nwybia56wiqfnjaslcnml3nzksw4clpkkv7vp8haga.nar.zst
+Compression: zstd
+FileHash: sha256:10dpg7v698nwybia56wiqfnjaslcnml3nzksw4clpkkv7vp8haga
+FileSize: 529198
+NarHash: sha256:1vxqbd22gvrips2qvyy5hfk7ldg9cd4yrh9jj99lr1bvlbrqrg9g
+NarSize: 1222296
+References: 3h1as5dymlqaw5nijr5j11ys8nkfjhdm-libxcb-wm-0.4.2 4nrqsbdc2jkv552401s94s19gz7c3jgg-scenefx-git-lib 55ywb3h33mv4h5yxvnfc4ddljfycycg4-wlroots-0.20.3 64hlzai4rmv2kp593yfcl6syxw87a6vw-pcre2-10.49 6fmf3zp29i595vshfv10qln56m2ypww8-pixman-0.46.4 6rbmc3cha6plfjlzii95vic5c4xkkcrx-glib-2.90.1 fnbham638axrrfpkmkhrmkhs50d76cyh-glibc-2.44-79 fs0cbcpvy8ab6ihvqcsmzv39dpgxfxyf-libxkbcommon-1.13.2 l4l4799qjpwnzncb84kss6q2k1548f88-cjson-1.7.19 lcd9r30kxrp0c766gm71plgndhc8rbf1-libxcb-1.17.0 pp8z4xybx90zg9p5wvkc3gsmlp58lvhl-libglvnd-1.7.0 rjfslmidx97pfqgnm1lkljqs8z9qbx9c-cairo-1.18.6 rvbbsqpyq14l0v6w3mx585zisiyhf7xf-libinput-1.31.3 w383bc6jyrp453y4b5qb3hf05r6wzmyz-pango-1.58.2 z9jhqv2y25ghybrk0h53fbavcmf1gxna-wayland-1.26.0
+Deriver: 8acjxpwzp1x6j6yzbswz8ykz2qzpci4v-mango-nightly.drv
+Sig: gimbal-cache-2:dGm4GBk60O5i+g+Db/S/xGwt7VN7dYCuKoGqurII0f9I8SdkqnsJfLNeSFrUQTk6C26FYiDRRNO7Av5LKpLwBw==

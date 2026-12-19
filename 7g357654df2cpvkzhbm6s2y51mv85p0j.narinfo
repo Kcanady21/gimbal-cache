@@ -1,0 +1,10 @@
+StorePath: /nix/store/7g357654df2cpvkzhbm6s2y51mv85p0j-gimbal-r-debian-names.txt
+URL: nar/1zlcnpxsir5fyvs52f4bw1wrbyi4bqay1w8cac6c7s5q33qiwl0y.nar.zst
+Compression: zstd
+FileHash: sha256:1zlcnpxsir5fyvs52f4bw1wrbyi4bqay1w8cac6c7s5q33qiwl0y
+FileSize: 2103
+NarHash: sha256:1fjfg2vficl7fkz42lbcwbpm3kwva36jr00hnfk31pnzjy5ywhas
+NarSize: 5184
+References: 
+Deriver: gqvd5wzchpj1a0day59p6bnfv4khvggl-gimbal-r-debian-names.txt.drv
+Sig: gimbal-cache-2:zmCHJUrcepYuGXckfmm6XaeG8AzZoQ6plbPNdfuMJ6Yc2x6viAn5qGL+f/NWn8vo5F3CSNqPMRBBh4N561FcDA==
