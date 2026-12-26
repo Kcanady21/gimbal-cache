@@ -1,0 +1,16 @@
+/nix/store/1k7ygf7w71bjn9d6xag7cs7ji0pk3bd3-mango-nightly
+/nix/store/7g357654df2cpvkzhbm6s2y51mv85p0j-gimbal-r-debian-names.txt
+/nix/store/7pjlxmnjnq3klylal7hw62wvh9vzlizh-xwayland-24.1.15
+/nix/store/7x7xq1rpxp2blvycaqmalm1c4cvln64r-gimbal-terminal-0.1.0
+/nix/store/dn6irjn36965svnn1f01wrhzp1hjqj93-gimbal-session-0.1.0
+/nix/store/f9jhjw456hrr9bkrj6jmixr5m74l893x-xdg-dbus-proxy-0.1.9
+/nix/store/gm6cx8wkjj727dpa8nrbly7cd00ilfhl-gimbal-text-0.1.5
+/nix/store/k1wi35lbsj7ngbii5gclfhbjhbz0kvyp-scenefx-git-lib
+/nix/store/k7g886wj87k6v485k5allh3b3ns2q7zg-gimage-0.1.1
+/nix/store/pm6d28f71s3q401nyqd7byw34wmigyha-gimbal-r-index.tsv
+/nix/store/qa2x7gh2kvx0ck3js2mrkdx01qyjh6ky-gimbal-files-0.5.2
+/nix/store/vv2zbnx4ksri70d4xydkzxzrml4vmbby-gimbal-manager-0.79.2
+/nix/store/ywf1gbiy66lqls9wzq0kasa3nv8ccirv-gimbal-nixpkgs-packages-a70507a-23bf328
+/nix/store/z8ph8y0hqqxgahsnqnf9dy306iawh0a4-r-pak-0.11.1
+/nix/store/zl6f3g7zghx7bnr3fr31zb47kk4xysxf-gimbal-r-4.6.1
+/nix/store/zs7njpgyhyfwrbwr883axjvjzdxm5plq-gimbal-r-tools

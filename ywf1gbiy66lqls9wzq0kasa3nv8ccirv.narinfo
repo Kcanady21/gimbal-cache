@@ -1,0 +1,10 @@
+StorePath: /nix/store/ywf1gbiy66lqls9wzq0kasa3nv8ccirv-gimbal-nixpkgs-packages-a70507a-23bf328
+URL: nar/13dhixlald2ya26x1cffd08iibaf2a08y87zmnh1zxx5ccg2fv32.nar.zst
+Compression: zstd
+FileHash: sha256:13dhixlald2ya26x1cffd08iibaf2a08y87zmnh1zxx5ccg2fv32
+FileSize: 1063157
+NarHash: sha256:0ixrffp6awr54afg766z0zdwy4zc4kp8k8kpp382pgzw8zlrfw0m
+NarSize: 3478840
+References: 
+Deriver: dphmaf1206qynnrpjx98a24vgll0cvpa-gimbal-nixpkgs-packages-a70507a-23bf328.drv
+Sig: gimbal-cache-2:1B3MHQ5OF/2pYgfjfG3YsdwtpdU3Yrd9sBaRsBkUYNzxI3QgURxABfQjwCfpB9n4wi+H2GAOt8lcZs0nC8fPCw==

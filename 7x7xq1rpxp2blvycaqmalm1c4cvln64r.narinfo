@@ -1,0 +1,10 @@
+StorePath: /nix/store/7x7xq1rpxp2blvycaqmalm1c4cvln64r-gimbal-terminal-0.1.0
+URL: nar/031i31yp6mn226s9s0zmay8yyras9ys0h0sh5jcgjbaqqccv94sc.nar.zst
+Compression: zstd
+FileHash: sha256:031i31yp6mn226s9s0zmay8yyras9ys0h0sh5jcgjbaqqccv94sc
+FileSize: 2880554
+NarHash: sha256:18wnvg6p3xdrliwblm4z45i1rhj8wccvp8r1xb9rajf8m5amcssv
+NarSize: 9250968
+References: 3r57nrabqka34f0rscv7i167sivz3fly-gcc-16.2.0-lib 6rbmc3cha6plfjlzii95vic5c4xkkcrx-glib-2.90.1 7x7xq1rpxp2blvycaqmalm1c4cvln64r-gimbal-terminal-0.1.0 c691da74llz7krh4w15ahyyvc25k23fc-gtksourceview-5.22.0 fnbham638axrrfpkmkhrmkhs50d76cyh-glibc-2.44-79 ghzam6352sirzgxjcn47x2fpf90znlpy-librsvg-2.63.4 gss30ycpjq1p3p3kjq665lniy4ybx2ld-dconf-51.0-lib h486sdcbbvjzc0m4rkw5dm0jmgap1hqg-gdk-pixbuf-2.44.8 hgzccglm9jkdc84z9yprcx0fw6h5g4la-gtk4-4.24.1 i95bi4d4jkkl2rxx22b4rc9zprb45ivf-libadwaita-1.10.0 rbkswxnk60vcvp631wg2zzjrjv1fi5af-libghostty-vt-1.0.2 rjfslmidx97pfqgnm1lkljqs8z9qbx9c-cairo-1.18.6 w383bc6jyrp453y4b5qb3hf05r6wzmyz-pango-1.58.2 x10krwnrn1376j6if7wmak5z099p8qqz-gsettings-desktop-schemas-51.0 yd8rmjh3aqg7gx79agzc44w7mqdwkfhg-graphene-1.10.8 z9jhqv2y25ghybrk0h53fbavcmf1gxna-wayland-1.26.0
+Deriver: v59ny60k1zv3rqz1y3sk1l2dl5s5x4mn-gimbal-terminal-0.1.0.drv
+Sig: gimbal-cache-2:rr8KaAFxT9Kqtf5g73hH2t40vpbiVnnOo9FrEM4F/rUAwzr/9GpQznwO7K5udhitPZ7xPt0izINp4qgLLN6GBg==
