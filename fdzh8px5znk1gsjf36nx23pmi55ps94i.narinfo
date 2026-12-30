@@ -1,0 +1,10 @@
+StorePath: /nix/store/fdzh8px5znk1gsjf36nx23pmi55ps94i-libghostty-vt-1.1.0
+URL: nar/0xm93gkygj2cgsv1iyqz25igia69p778v1chw37bnbs7j472zyrm.nar.zst
+Compression: zstd
+FileHash: sha256:0xm93gkygj2cgsv1iyqz25igia69p778v1chw37bnbs7j472zyrm
+FileSize: 1040393
+NarHash: sha256:016m4i901z0ffb1cvs8j996vxjyhjy08w5is33d3k2v6gwp4lb7s
+NarSize: 2818432
+References: 
+Deriver: f24h75fa2lfxqgchns3j348ili05qjvk-libghostty-vt-1.1.0.drv
+Sig: gimbal-cache-2:2dOcD/Hh01aatbbj5Orqn4DZxZca3q7IewVKS6XpX/LV6xpBcP4wDraf7FkFvjwli5gcbFWrEGcZiQCaovhpDw==

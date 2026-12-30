@@ -1,0 +1,10 @@
+StorePath: /nix/store/k7g886wj87k6v485k5allh3b3ns2q7zg-gimage-0.1.1
+URL: nar/1fxx7jh235b1zi38b7s84f5nw4cdwwy3l981vvzlnvrjlnn3zd4a.nar.zst
+Compression: zstd
+FileHash: sha256:1fxx7jh235b1zi38b7s84f5nw4cdwwy3l981vvzlnvrjlnn3zd4a
+FileSize: 3836163
+NarHash: sha256:0y09xn26wjnq0hh8wz0drx80d5j0jgbgidjiiwy0dgfbzm03p4fl
+NarSize: 11568536
+References: 3r57nrabqka34f0rscv7i167sivz3fly-gcc-16.2.0-lib 6ilvnj7fp3gpgsigkxa23bnvxnxbl0d9-bubblewrap-0.13.1 6rbmc3cha6plfjlzii95vic5c4xkkcrx-glib-2.90.1 fnbham638axrrfpkmkhrmkhs50d76cyh-glibc-2.44-79 ghzam6352sirzgxjcn47x2fpf90znlpy-librsvg-2.63.4 gss30ycpjq1p3p3kjq665lniy4ybx2ld-dconf-51.0-lib gvmxs8mpyrqhnq7l0z79nxqyyiq4md0c-fontconfig-2.18.4-lib h12abh1k708db0pf4zqsiihl5rsx7vqj-libseccomp-2.6.2-lib h486sdcbbvjzc0m4rkw5dm0jmgap1hqg-gdk-pixbuf-2.44.8 hgzccglm9jkdc84z9yprcx0fw6h5g4la-gtk4-4.24.1 i95bi4d4jkkl2rxx22b4rc9zprb45ivf-libadwaita-1.10.0 k7g886wj87k6v485k5allh3b3ns2q7zg-gimage-0.1.1 r3a79hi09psn1jgavgf7ciw0cnjgh92l-glycin-loaders-2.2.3 rjfslmidx97pfqgnm1lkljqs8z9qbx9c-cairo-1.18.6 wwr6w3hpcyrrg3ynqj4w7pns6im8a0mq-libgweather-4.6.0 x10krwnrn1376j6if7wmak5z099p8qqz-gsettings-desktop-schemas-51.0 yd8rmjh3aqg7gx79agzc44w7mqdwkfhg-graphene-1.10.8
+Deriver: f9fj85dm2kzh18ks8a1ygn0k9ihryidq-gimage-0.1.1.drv
+Sig: gimbal-cache-2:UOTAXJEd7sD4WawQr5umz5O69a2ipHvBA0PjIAQkZGX6CrHlWZgz9kx+v9z2/BQNfXTr7uW88+esQcoktqUnBw==

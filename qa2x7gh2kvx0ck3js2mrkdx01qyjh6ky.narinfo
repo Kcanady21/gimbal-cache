@@ -1,0 +1,10 @@
+StorePath: /nix/store/qa2x7gh2kvx0ck3js2mrkdx01qyjh6ky-gimbal-files-0.5.2
+URL: nar/0z6mmfx5b7xbqf7b4r58jvk9061jr50njhyqqkrwfs2dbx8y1dah.nar.zst
+Compression: zstd
+FileHash: sha256:0z6mmfx5b7xbqf7b4r58jvk9061jr50njhyqqkrwfs2dbx8y1dah
+FileSize: 5774383
+NarHash: sha256:03j1xjfhyb9klwlpn1113nhg7gqjrq8bhrsvybg07x3qwhk19q0z
+NarSize: 15686504
+References: 3r57nrabqka34f0rscv7i167sivz3fly-gcc-16.2.0-lib 6rbmc3cha6plfjlzii95vic5c4xkkcrx-glib-2.90.1 fnbham638axrrfpkmkhrmkhs50d76cyh-glibc-2.44-79 ghzam6352sirzgxjcn47x2fpf90znlpy-librsvg-2.63.4 gss30ycpjq1p3p3kjq665lniy4ybx2ld-dconf-51.0-lib h486sdcbbvjzc0m4rkw5dm0jmgap1hqg-gdk-pixbuf-2.44.8 hgzccglm9jkdc84z9yprcx0fw6h5g4la-gtk4-4.24.1 i95bi4d4jkkl2rxx22b4rc9zprb45ivf-libadwaita-1.10.0 qa2x7gh2kvx0ck3js2mrkdx01qyjh6ky-gimbal-files-0.5.2 rjfslmidx97pfqgnm1lkljqs8z9qbx9c-cairo-1.18.6 w383bc6jyrp453y4b5qb3hf05r6wzmyz-pango-1.58.2 x10krwnrn1376j6if7wmak5z099p8qqz-gsettings-desktop-schemas-51.0 yd8rmjh3aqg7gx79agzc44w7mqdwkfhg-graphene-1.10.8 z9jhqv2y25ghybrk0h53fbavcmf1gxna-wayland-1.26.0
+Deriver: lr19n8cqd7kq08kw3v6sn8zdf39psnnd-gimbal-files-0.5.2.drv
+Sig: gimbal-cache-2:sk9Hf+n2+S+SR/2Zsr1EGYQXQGUNQLPSOh3cXYhp2FM/AiSQfevWhjBSc13b5CgHdN2CKod0rQ1Pcr2hzCELCg==

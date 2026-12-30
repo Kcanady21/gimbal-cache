@@ -1,0 +1,10 @@
+StorePath: /nix/store/zs7njpgyhyfwrbwr883axjvjzdxm5plq-gimbal-r-tools
+URL: nar/1024pv4i5hvid4z9l6qyqphabwbdgsr0s0p0vz51nk9ps8qik4ww.nar.zst
+Compression: zstd
+FileHash: sha256:1024pv4i5hvid4z9l6qyqphabwbdgsr0s0p0vz51nk9ps8qik4ww
+FileSize: 779
+NarHash: sha256:0xvl36h328dj5j1spr5hmxikajyi5962cs4532irb4zsn0fqmswh
+NarSize: 8336
+References: alba1v6yhnp6j9r61vi1cvvqd613l5xk-cmake-4.5.0 ifybrwbk9v444cbc1nw2w40l7dfkxpjd-gcc-wrapper-16.2.0 k9pmppn7xcyvnbd4i5n54sgdljc88da9-gnumake-4.4.1 pwb58krz8i9lh9dhgi3nzp046abawapl-pkg-config-wrapper-0.29.2 q1ivnqry4n75vmvpnlhvkd40f49c7jqi-gfortran-wrapper-16.2.0
+Deriver: 0bk25w319638h048k1a3hqgcvajwla59-gimbal-r-tools.drv
+Sig: gimbal-cache-2:jIVnotE82kiqv/jqeJBRXlITjlqqSca08lTmuLxGHgNCORE5BUSdhc/vDqKU7oE8Q/lfocABdE6clNO0TOs1BQ==
